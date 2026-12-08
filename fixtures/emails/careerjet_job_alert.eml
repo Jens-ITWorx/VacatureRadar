@@ -1,0 +1,13 @@
+From: Careerjet Job Alert <alerts@careerjet.be>
+To: radar@example.invalid
+Date: Wed, 22 Jul 2026 08:15:00 +0200
+Message-ID: <sanitized-careerjet-alert-001@example.invalid>
+Subject: Nieuwe jobs rond Hasselt
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body><h1>Nieuwe jobs</h1>
+<a href="https://www.careerjet.be/jobad/be-fixture-1001">System Engineer</a>
+<a href="https://outside.example.invalid/jobs/unsafe">Externe advertentie</a>
+<a href="https://www.careerjet.be/account/alerts">Alert beheren</a>
+</body></html>

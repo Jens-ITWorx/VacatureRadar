@@ -1,0 +1,14 @@
+From: ictjob.be Job Alert <alerts@ictjob.be>
+To: radar@example.invalid
+Date: Wed, 22 Jul 2026 08:05:00 +0200
+Message-ID: <sanitized-ictjob-alert-001@example.invalid>
+Subject: Nieuwe Belgische IT-vacatures
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<h1>Je IT Job Alert</h1>
+<a href="https://www.ictjob.be/nl/it-vacatures-zoeken/cloud-engineer/fixture-1001">Cloud Engineer</a>
+<a href="https://outside.example.invalid/jobs/unsafe">Advertentietracker</a>
+<a href="https://www.ictjob.be/nl/account/preferences">Voorkeuren beheren</a>
+</body></html>

@@ -1,0 +1,15 @@
+.git
+.venv
+__pycache__
+.pytest_cache
+.coverage
+htmlcov
+local
+media
+backups
+logs
+docs/reference/*.docx
+docs/reference/*.pdf
+docs/design/stitch-reference
+docs/design/validation
+artifacts

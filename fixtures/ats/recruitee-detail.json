@@ -1,0 +1,16 @@
+﻿{
+  "provider": "recruitee",
+  "vacancy": {
+    "referenceId": "rc-open-1",
+    "jobTitle": "System Engineer",
+    "data": {
+      "url": "https://acme.recruitee.com/o/system-engineer"
+    },
+    "city": "Brussel",
+    "work_type": "on_site",
+    "type": "permanent",
+    "descriptionPlain": "<p>Maintain cloud infrastructure.</p>",
+    "created_at": "2026-03-05T08:00:00Z",
+    "expiryDate": "2026-04-30T00:00:00Z"
+  }
+}

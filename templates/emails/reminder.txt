@@ -1,0 +1,18 @@
+VacatureRadar — {{ reminder.reminder_type|default:"herinnering" }}
+
+{{ reminder.job_title|default:"Vacature" }}
+{{ reminder.employer|default:"Onbekende werkgever" }}
+
+{% if reminder.reminder_type == "closing" %}
+Deze vacature sluit op: {{ reminder.valid_through }}.
+{% elif reminder.reminder_type == "follow_up" %}
+Opvolgingsdatum: {{ reminder.follow_up_date }}.
+Status dossier: {{ reminder.job_status }}.
+{% elif reminder.reminder_type == "top_match" %}
+Topmatch gevonden met score {{ reminder.score|floatformat:0 }}/100
+En confidence {{ reminder.confidence|floatformat:2 }}.
+{% endif %}
+
+Bron: {{ reminder.link }}
+
+Open vacature in VacatureRadar om dossierstatus bij te werken.

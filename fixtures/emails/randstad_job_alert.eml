@@ -1,0 +1,13 @@
+From: Randstad Job Alert <alerts@randstad.be>
+To: radar@example.invalid
+Date: Wed, 22 Jul 2026 08:15:00 +0200
+Message-ID: <sanitized-randstad-alert-001@example.invalid>
+Subject: Jobs in Limburg
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body><h1>Jobalert</h1>
+<a href="https://www.randstad.be/jobs/infrastructure-engineer_hasselt_fixture-1002/">Infrastructure Engineer</a>
+<a href="https://outside.example.invalid/jobs/unsafe">Externe advertentie</a>
+<a href="https://www.randstad.be/my-randstad/manage-email-alerts/">Accountinstellingen</a>
+</body></html>

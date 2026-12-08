@@ -1,0 +1,16 @@
+{
+  "title": "Infrastructure Engineer",
+  "employer_name": "Example Public IT",
+  "external_id": "VR-DEMO-001",
+  "location_text": "Hasselt, Limburg, 3500, BE",
+  "region": "Limburg",
+  "postal_code": "3500",
+  "country": "BE",
+  "employment_types": [
+    "FULL_TIME",
+    "PERMANENT"
+  ],
+  "workplace_type": "TELECOMMUTE",
+  "date_posted": "2026-07-20",
+  "valid_through": "2026-08-31T23:59:00+02:00"
+}

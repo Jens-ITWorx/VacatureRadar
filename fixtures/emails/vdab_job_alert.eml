@@ -1,0 +1,27 @@
+From: VDAB Job Alerts <vacatures@vdab.be>
+To: radar@example.invalid
+Date: Tue, 21 Jul 2026 05:30:00 +0200
+Message-ID: <sanitized-vdab-alert-001@example.invalid>
+Subject: Nieuwe jobs voor softwareontwikkeling in Limburg
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="vacatureradar-boundary"
+
+--vacatureradar-boundary
+Content-Type: text/plain; charset="utf-8"
+
+Er zijn nieuwe vacatures voor je VDAB-jobalert.
+https://www.vdab.be/vindeenjob/vacatures/70000001
+https://www.vdab.be/vindeenjob/vacatures/70000002
+https://www.vdab.be/jobs/job-alerts/uitschrijven
+
+--vacatureradar-boundary
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<h1>Nieuwe vacatures voor je jobalert</h1>
+<a href="https://www.vdab.be/vindeenjob/vacatures/70000001">Python developer</a>
+<a href="https://www.vdab.be/vindeenjob/vacatures/70000002">Cloud engineer</a>
+<a href="https://www.vdab.be/jobs/job-alerts/uitschrijven">Uitschrijven</a>
+</body></html>
+
+--vacatureradar-boundary--

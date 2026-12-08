@@ -1,0 +1,23 @@
+From: Vacaturemeldingen <alerts@example-mail.invalid>
+To: jens@example.invalid
+Date: Mon, 20 Jul 2026 07:15:00 +0200
+Message-ID: <vacatureradar-demo-001@example.invalid>
+Subject: 2 nieuwe vacatures voor Infrastructure Engineer
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="demo-boundary"
+
+--demo-boundary
+Content-Type: text/plain; charset="utf-8"
+
+Infrastructure Engineer bij Example Public IT
+https://jobs.example.org/vacatures/infrastructure-engineer?utm_source=alert
+
+Bekijk ook op LinkedIn:
+https://www.linkedin.com/jobs/view/123456
+
+Afmelden: https://alerts.example.invalid/unsubscribe
+--demo-boundary
+Content-Type: text/html; charset="utf-8"
+
+<html><body><h1>Nieuwe vacatures</h1><p><a href="https://jobs.example.org/vacatures/infrastructure-engineer?utm_source=alert">Infrastructure Engineer — Example Public IT</a></p><p><a href="https://www.linkedin.com/jobs/view/123456">Bekijk op LinkedIn</a></p><p><a href="https://alerts.example.invalid/unsubscribe">Afmelden</a></p></body></html>
+--demo-boundary--

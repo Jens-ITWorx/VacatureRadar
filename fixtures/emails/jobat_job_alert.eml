@@ -1,0 +1,14 @@
+From: Jobat Job Alert <alerts@jobat.be>
+To: radar@example.invalid
+Date: Wed, 22 Jul 2026 08:10:00 +0200
+Message-ID: <sanitized-jobat-alert-001@example.invalid>
+Subject: Jobs op maat in Limburg
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<h1>Jobs op maat</h1>
+<a href="https://www.jobat.be/nl/jobs/data-engineer/fixture-1002">Data Engineer</a>
+<a href="https://outside.example.invalid/jobs/unsafe">Partnerlink</a>
+<a href="https://www.jobat.be/nl/privacy">Privacy</a>
+</body></html>
