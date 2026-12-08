@@ -9,17 +9,15 @@ VacatureRadar follows permitted employer sites, ATS pages, feeds and job-alert m
 
 ## Product tour
 
-These captures use a sanitised local demo; the visible counts are sample data.
+The screenshots show VacatureRadar 0.3.17 with its fictional local job fixture.
 
-| Ranked matches | Explainable job detail |
-| --- | --- |
-| ![Ranked matches and search filters](docs/screenshots/readme/matches-dark.png) | ![Job analysis with fit and data-quality signals](docs/screenshots/readme/job-analysis-dark.png) |
+1. Open a ranked vacancy from the dashboard.
+2. Read the match explanation and its evidence. Fit and data quality are separate signals.
+3. Save an opportunity or track its next step from the application pipeline.
 
-| Application tracking | Source health |
-| --- | --- |
-| ![Application pipeline](docs/screenshots/readme/applications-dark.png) | ![Source policy and health](docs/screenshots/readme/sources-light.png) |
+![Job analysis with evidence for a fictional vacancy](docs/screenshots/readme/job-analysis-light.png)
 
-Also explore the [skills radar](docs/screenshots/readme/skills-light.png), [employer intelligence](docs/screenshots/readme/employers-light.png), [automation center](docs/screenshots/readme/automation-dark.png) and [mobile profile](docs/screenshots/readme/profile-mobile-light.png).
+More views: [ranked matches](docs/screenshots/readme/matches-dark.png), [application pipeline](docs/screenshots/readme/applications-dark.png), [source health](docs/screenshots/readme/sources-light.png) and [mobile profile](docs/screenshots/readme/profile-mobile-light.png).
 
 ## Features
 
