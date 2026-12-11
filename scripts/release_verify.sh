@@ -241,9 +241,7 @@ run_smoke() {
 
 echo "Starten VR-117 releaseverificatie (${release_ts})..."
 
-./scripts/codex_verify.sh
-python scripts/backlog.py validate
-python scripts/validate_task_ledger.py
+./scripts/verify.sh
 python scripts/validate_repository.py
 
 echo "Bouw clean release-artifact..."

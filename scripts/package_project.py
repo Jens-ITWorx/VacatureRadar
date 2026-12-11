@@ -118,7 +118,7 @@ def main() -> int:
     parser.add_argument(
         "--manifest-only",
         action="store_true",
-        help="Werk alleen PROJECT_MANIFEST.json in de repository bij.",
+        help="Schrijf PROJECT_MANIFEST.json in de repository (wordt niet gecommit).",
     )
     parser.add_argument(
         "output",

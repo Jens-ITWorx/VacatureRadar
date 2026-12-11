@@ -24,7 +24,8 @@ class MigrationMaintenanceMiddleware:
         except (OSError, RuntimeError):
             held = True
         health = request.method in {"GET", "HEAD"} and request.path_info in {
-            "/health/ready/", "/health/live/",
+            "/health/ready/",
+            "/health/live/",
         }
         if held and not health:
             response = JsonResponse({"error": "migration_maintenance"}, status=503)

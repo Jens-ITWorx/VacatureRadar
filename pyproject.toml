@@ -1,6 +1,6 @@
 [project]
 name = "vacatureradar"
-version = "0.3.14"
+version = "0.3.17"
 description = "Persoonlijke autonome vacature-assistent voor toegestane publieke bronnen en vacaturemails."
 readme = "README.md"
 requires-python = ">=3.12,<3.14"

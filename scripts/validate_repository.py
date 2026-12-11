@@ -31,18 +31,12 @@ REQUIRED_ENV_KEYS = {
 }
 REQUIRED_DOCS = {
     "README.md",
-    "AGENTS.md",
-    "CODEX_START_HERE.md",
-    "docs/ai/BACKLOG.yaml",
-    "docs/ai/PROJECT_STATE.md",
     "docs/quality/DEFINITION_OF_DONE.md",
     "docs/quality/THREAT_MODEL.md",
-    "docs/quality/TRACEABILITY_MATRIX.md",
     "docs/operations/UNRAID_DEPLOYMENT.md",
     "docs/operations/NGINX_PROXY_MANAGER.md",
     "deployment/production.env.example",
     "docs/api/openapi.yaml",
-    ".agents/skills/vacatureradar-maintainer/SKILL.md",
 }
 
 
@@ -71,7 +65,6 @@ def validate_yaml_contracts() -> None:
         "config-data/profile.example.yaml",
         "config-data/seed_sources.yaml",
         "config-data/source_policy.yaml",
-        "docs/ai/BACKLOG.yaml",
         "docs/api/openapi.yaml",
     ):
         payload = parse_yaml(relative)
@@ -125,6 +118,8 @@ def validate_markdown_links() -> None:
         if not any(part in {".venv", ".pytest_cache", ".ruff_cache"} for part in path.parts)
     ]
     for path in markdown_files:
+        # The public exporter installs this template at the root of its output.
+        link_base = ROOT if path == ROOT / "public-source/README.md" else path.parent
         text = path.read_text(encoding="utf-8")
         for match in MARKDOWN_LINK.finditer(text):
             target = match.group(1).strip().strip("<>")
@@ -133,7 +128,7 @@ def validate_markdown_links() -> None:
             target = target.split("#", 1)[0].split("?", 1)[0]
             if not target:
                 continue
-            resolved = (path.parent / unquote(target)).resolve()
+            resolved = (link_base / unquote(target)).resolve()
             try:
                 resolved.relative_to(ROOT.resolve())
             except ValueError:
@@ -145,27 +140,11 @@ def validate_markdown_links() -> None:
         raise ValidationError("Ongeldige lokale Markdownlinks:\n- " + "\n- ".join(failures))
 
 
-def validate_skill_frontmatter() -> None:
-    path = ROOT / ".agents/skills/vacatureradar-maintainer/SKILL.md"
-    text = path.read_text(encoding="utf-8")
-    if not text.startswith("---\n"):
-        raise ValidationError("SKILL.md mist YAML-frontmatter")
-    _, frontmatter, _ = text.split("---", 2)
-    payload = yaml.safe_load(frontmatter)
-    if not isinstance(payload, dict):
-        raise ValidationError("SKILL.md-frontmatter is ongeldig")
-    if payload.get("name") != "vacatureradar-maintainer":
-        raise ValidationError("SKILL.md heeft onverwachte name")
-    description = payload.get("description")
-    if not isinstance(description, str) or len(description.strip()) < 40:
-        raise ValidationError("SKILL.md description is te kort")
-
-
 def validate_no_runtime_secrets() -> None:
     forbidden_files = [ROOT / ".env", ROOT / "local/db.sqlite3"]
     present = [str(path.relative_to(ROOT)) for path in forbidden_files if path.exists()]
     # Een lokale ontwikkelcheckout mag deze bestanden hebben; de packagegate verwijdert ze.
-    # Alleen een waarschuwing zodat codex_bootstrap bruikbaar blijft.
+    # Alleen een waarschuwing zodat scripts/bootstrap.sh bruikbaar blijft.
     if present:
         print(f"Waarschuwing: lokale runtimebestanden aanwezig en uitgesloten van ZIP: {present}")
 
@@ -176,7 +155,6 @@ def main() -> int:
         validate_yaml_contracts()
         validate_env_example()
         validate_markdown_links()
-        validate_skill_frontmatter()
         validate_no_runtime_secrets()
     except ValidationError as exc:
         print(f"Repositoryvalidatiefout: {exc}", file=sys.stderr)

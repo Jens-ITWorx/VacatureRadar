@@ -13,12 +13,8 @@ ROOT_NAME = "VacatureRadar_Project"
 MANIFEST_PATH = f"{ROOT_NAME}/PROJECT_MANIFEST.json"
 REQUIRED_PATHS = {
     f"{ROOT_NAME}/README.md",
-    f"{ROOT_NAME}/CODEX_START_HERE.md",
-    f"{ROOT_NAME}/AGENTS.md",
-    f"{ROOT_NAME}/docs/ai/BACKLOG.yaml",
-    f"{ROOT_NAME}/docs/ai/PROJECT_STATE.md",
-    f"{ROOT_NAME}/scripts/codex_bootstrap.sh",
-    f"{ROOT_NAME}/scripts/codex_verify.sh",
+    f"{ROOT_NAME}/scripts/bootstrap.sh",
+    f"{ROOT_NAME}/scripts/verify.sh",
     f"{ROOT_NAME}/uv.lock",
     MANIFEST_PATH,
 }

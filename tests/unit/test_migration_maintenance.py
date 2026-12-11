@@ -7,15 +7,18 @@ from django.test import RequestFactory
 from apps.core.middleware import MigrationMaintenanceMiddleware
 
 
-@pytest.mark.parametrize("method,path,allowed", [
-    ("GET", "/health/ready/", True),
-    ("HEAD", "/health/live/", True),
-    ("POST", "/health/ready/", False),
-    ("GET", "/health/ready", False),
-    ("GET", "/", False),
-    ("POST", "/accounts/login/", False),
-    ("OPTIONS", "/health/live/", False),
-])
+@pytest.mark.parametrize(
+    "method,path,allowed",
+    [
+        ("GET", "/health/ready/", True),
+        ("HEAD", "/health/live/", True),
+        ("POST", "/health/ready/", False),
+        ("GET", "/health/ready", False),
+        ("GET", "/", False),
+        ("POST", "/accounts/login/", False),
+        ("OPTIONS", "/health/live/", False),
+    ],
+)
 def test_held_candidate_only_allows_exact_safe_health(method, path, allowed):
     downstream = Mock(return_value=HttpResponse("ok"))
     with patch("apps.core.middleware.hold_active", return_value=True):

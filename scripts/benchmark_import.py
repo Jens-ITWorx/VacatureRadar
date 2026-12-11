@@ -111,9 +111,7 @@ def main() -> int:
     parser.add_argument("--dataset", type=Path, default=DEFAULT_DATASET)
     parser.add_argument("--jobs", type=int, default=250)
     parser.add_argument("--iterations", type=int, default=3)
-    parser.add_argument(
-        "--output", type=Path, default=Path("artifacts/import-performance-report.json")
-    )
+    parser.add_argument("--output", type=Path, default=Path("local/import-performance-report.json"))
     args = parser.parse_args()
     report = run_isolated_benchmark(
         dataset=args.dataset, jobs=args.jobs, iterations=args.iterations, output=args.output

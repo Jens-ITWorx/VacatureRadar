@@ -30,3 +30,15 @@ Thumbs.db
 logs/
 backups/
 celerybeat-schedule
+
+# Generated artifacts
+artifacts/
+PROJECT_MANIFEST.json
+
+# Local AI-assistant and agent files (never committed)
+AGENTS.md
+CLAUDE.md
+.agents/
+.claude/
+.codex/
+.cursor/

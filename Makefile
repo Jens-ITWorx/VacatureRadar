@@ -1,4 +1,4 @@
-.PHONY: help install lock migrate test lint format check run worker beat shell demo backup verify package backlog
+.PHONY: help install lock migrate test lint format check run worker beat shell demo backup verify package
 
 help:
 	@printf '%s\n' \
@@ -51,10 +51,7 @@ backup:
 	./scripts/backup.sh
 
 verify:
-	./scripts/codex_verify.sh
-
-backlog:
-	uv run python scripts/backlog.py next
+	./scripts/verify.sh
 
 package:
 	uv run python scripts/package_project.py

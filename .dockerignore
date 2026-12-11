@@ -11,5 +11,4 @@ logs
 docs/reference/*.docx
 docs/reference/*.pdf
 docs/design/stitch-reference
-docs/design/validation
 artifacts
