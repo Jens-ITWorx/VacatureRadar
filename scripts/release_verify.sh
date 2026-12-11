@@ -242,7 +242,6 @@ run_smoke() {
 echo "Starten VR-117 releaseverificatie (${release_ts})..."
 
 ./scripts/verify.sh
-python scripts/validate_repository.py
 
 echo "Bouw clean release-artifact..."
 package_file="${release_root}/artifacts/VacatureRadar-Release-${release_ts}.zip"

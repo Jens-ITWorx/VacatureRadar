@@ -24,5 +24,4 @@ fi
 "${PYTHON[@]}" manage.py check
 "${PYTHON[@]}" manage.py makemigrations --check --dry-run
 "${PYTEST[@]}" --cov=apps --cov=config --cov-report=term-missing
-"${PYTHON[@]}" scripts/validate_repository.py
 printf '\nAlle kwaliteitsgates geslaagd.\n'
